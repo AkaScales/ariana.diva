@@ -8,10 +8,10 @@ const CONFIG = {
   status: "Available now",            // Put "" to hide
   aiLabel: "",                        // If the model is AI-generated, write "AI-generated model"
 
-  profilePicture: "profile.svg", // Round profile picture
-  coverPhoto: "cover.svg",       // Big top photo
-  backgroundPhoto: "background.svg", // Blurred photo behind the page
-  backgroundBlur: 95,                       // 0 = sharp, higher = blurrier
+  profilePicture: "https://i.postimg.cc/v8J1gTbb/arianaa.png", // Round profile picture
+  coverPhoto: "https://i.postimg.cc/rz2L87Bt/Yes.png",       // Big top photo
+  backgroundPhoto: "https://i.postimg.cc/K8N4H5T5/ari1.png", // Blurred photo behind the page
+  backgroundBlur: 65,                       // 0 = sharp, higher = blurrier
   gallery: [],                          // Optional, e.g. ["1.jpg", "2.jpg"]
 
   // Logos: paste an image link, or a file like "telegram-logo.png"
@@ -19,10 +19,10 @@ const CONFIG = {
   fanvueLogo: "fanvue-logo.png",
 
   telegramText: "Chat with me on Telegram",
-  telegramLink: "https://t.me/YOUR_USERNAME",
+  telegramLink: "https://t.me/+OwSjFl07LxIzNzI0",
 
-  fanvueText: "Exclusive content on Fanvue",
-  fanvueLink: "https://www.fanvue.com/YOUR_USERNAME",
+  fanvueText: "Mommys Exclusive ;) ",
+  fanvueLink: "https://www.fanvue.com/ariana_diva",
 
   // Age question shown before Fanvue
   ageQuestion: "Are you 18 years old or older?",
