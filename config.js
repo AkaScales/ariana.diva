@@ -11,7 +11,7 @@ const CONFIG = {
   profilePicture: "https://i.postimg.cc/v8J1gTbb/arianaa.png", // Round profile picture
   coverPhoto: "https://i.postimg.cc/rz2L87Bt/Yes.png",       // Big top photo
   backgroundPhoto: "https://i.postimg.cc/K8N4H5T5/ari1.png", // Blurred photo behind the page
-  backgroundBlur: 65,                       // 0 = sharp, higher = blurrier
+  backgroundBlur: 45,                       // 0 = sharp, higher = blurrier
   gallery: [],                          // Optional, e.g. ["1.jpg", "2.jpg"]
 
   // Logos: paste an image link, or a file like "telegram-logo.png"
