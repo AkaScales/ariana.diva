@@ -15,8 +15,8 @@ const CONFIG = {
   gallery: [],                          // Optional, e.g. ["1.jpg", "2.jpg"]
 
   // Logos: paste an image link, or a file like "telegram-logo.png"
-  telegramLogo: "telegram-logo.png",
-  fanvueLogo: "fanvue-logo.png",
+  telegramLogo: "https://i.postimg.cc/8kR2gXKg/dawdawdadawda.png",
+  fanvueLogo: "https://i.postimg.cc/wTcgFj88/Sticka.jpg",
 
   telegramText: "Chat with me on Telegram",
   telegramLink: "https://t.me/+OwSjFl07LxIzNzI0",
